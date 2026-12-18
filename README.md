@@ -22,9 +22,5 @@
 -->
 
 <p align="center">
-  Visitor count 
-  <br>
-  <img src="https://profile-counter.glitch.me/lazy-devv/count.svg" />
-  <br>
   <img height='120px' src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" />
 </p>
