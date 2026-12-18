@@ -4,7 +4,6 @@
 <br>
 
 ### About me
-- 🌱 I’m currently learning **Jetpack Compose**
 - 👯 I’m looking to collaborate on **interesting projects**
 - 📫 How to reach me: **[Click to see my all accounts](https://myurls.co/muzaffariy)**
 
